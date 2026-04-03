@@ -1,6 +1,3 @@
-*This activity has been created as part of the 42 curriculum by sabu-kha *
-
-((ft_printf))
 ## Description
 
 ft_printf is a recoding of the standard C printf function.
